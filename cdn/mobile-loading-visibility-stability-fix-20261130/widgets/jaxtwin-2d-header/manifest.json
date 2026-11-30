@@ -1,0 +1,21 @@
+{
+  "name": "jaxtwin-2d-header",
+  "label": "JaxTwin 2D Header",
+  "type": "widget",
+  "version": "3.0.0",
+  "exbVersion": "1.21.0",
+  "author": "JaxTwin",
+  "description": "Two-mode top navigation for the JaxTwin 2D blank-page experience, paired with JaxTwin 2D Workspace.",
+  "license": "",
+  "properties": {
+    "hasConfigInSettingPage": false,
+    "hasSettingPage": false
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 1100,
+    "height": 58
+  }
+}

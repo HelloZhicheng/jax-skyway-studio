@@ -1,0 +1,1 @@
+{"id":"/","name":"JaxTwin","short_name":"JaxTwin","description":"Explore Jacksonville and student designs.","start_url":"/?mobile=1","scope":"/","display":"standalone","display_override":["fullscreen","standalone"],"background_color":"#14191b","theme_color":"#14191b","icons":[{"src":"/data/jaxtwin-app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
