@@ -52,6 +52,7 @@ export async function onRequest(context) {
     const base = BACKENDS[resource];
     const path = resource==='guest' ? (
       extra.length===0 ? '/guest' :
+      extra.length===1 && extra[0]==='object' && ['GET','HEAD'].includes(request.method) ? '/object' :
       extra[0]==='_r2_download' ? '/_r2_download' :
       ['_r2_upload','_r2_part','_r2_complete'].includes(extra[0]) ? '/'+extra.join('/') : null
     ) : resource==='display' ? (extra.length===0?'/':null) :
@@ -73,6 +74,11 @@ export async function onRequest(context) {
     let response;
     try {
       response = binding?.fetch ? await binding.fetch(payload) : await fetch(payload);
+      // A stale/misbound guest service can still answer catalog POSTs while
+      // returning 404 for R2 objects. The direct public Worker is read-only for
+      // GET/HEAD and is the authoritative compatibility path used by clients.
+      if(resource==='guest' && path==='/object' && response.status===404 && binding?.fetch)
+        response=await fetch(new Request(upstreamUrl,{method:request.method,headers:backendHeaders}));
     } catch(e) {
       console.error('CLOUDFLARE_BACKEND_ERROR',resource,e);
       return json({error:'CLOUDFLARE_BACKEND_UNAVAILABLE',resource},502);
