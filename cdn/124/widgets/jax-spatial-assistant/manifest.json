@@ -1,0 +1,22 @@
+{
+  "name": "jax-spatial-assistant",
+  "label": "JAX Spatial Assistant",
+  "type": "widget",
+  "version": "0.1.0",
+  "exbVersion": "1.21.0",
+  "author": "JaxTwin",
+  "description": "English-language spatial assistant for finding and controlling 2D and 3D ArcGIS layers.",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "properties": {
+    "hasMap": true
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 390,
+    "height": 580
+  }
+}
