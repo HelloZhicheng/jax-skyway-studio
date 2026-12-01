@@ -1,0 +1,21 @@
+{
+  "name": "jax-v12-workflow-rail",
+  "label": "JaxTwin V1.2 Text Navigation",
+  "type": "widget",
+  "version": "1.2.6",
+  "exbVersion": "1.21.0",
+  "author": "JaxTwin Workspace",
+  "description": "Compact vertical Explore / Analysis / Design text-only buttons.",
+  "copyright": "",
+  "license": "",
+  "properties": {
+    "hasConfig": false
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 124,
+    "height": 119
+  }
+}
