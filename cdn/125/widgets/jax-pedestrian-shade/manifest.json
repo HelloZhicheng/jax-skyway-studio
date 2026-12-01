@@ -1,0 +1,19 @@
+{
+  "name": "jax-pedestrian-shade",
+  "label": "Pedestrian Shade",
+  "type": "widget",
+  "version": "1.3.0",
+  "exbVersion": "1.21.0",
+  "author": "JaxTwin",
+  "description": "Manual multi-route pedestrian shade analysis with optional hourly profiles",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "properties": {
+    "hasSettingPage": true
+  },
+  "defaultSize": {
+    "width": 340,
+    "height": 600
+  }
+}
