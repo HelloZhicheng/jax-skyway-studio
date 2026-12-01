@@ -4,15 +4,15 @@
 /cdn/123/config.json
   Cache-Control: no-cache, must-revalidate
 
-/cdn/123/widgets/jaxtwin-unified-shell-r4e8aec1/*
-  Cache-Control: public, max-age=31536000, immutable
-
-/cdn/123/widgets/chunks/jax-shell-public-share-r4e8aec1.js
-  Cache-Control: public, max-age=31536000, immutable
-
 /cdn/123/widgets/jaxtwin-unified-shell-env1/*
   Cache-Control: public, max-age=31536000, immutable
 
 /cdn/123/widgets/chunks/jax-shell-public-share-env1.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/cdn/123/widgets/jaxtwin-unified-shell-env2/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/cdn/123/widgets/chunks/jax-shell-public-share-env2.js
   Cache-Control: public, max-age=31536000, immutable
 
