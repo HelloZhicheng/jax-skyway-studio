@@ -1,0 +1,24 @@
+{
+  "name": "jax-3d-measurement",
+  "label": "3D Measurement",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "JaxTwin",
+  "description": "3D distance / height and area measurement for the existing JaxTwin ArcGIS Scene. Uses SDK web components.",
+  "copyright": "",
+  "license": "",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "properties": {
+    "hasConfigInSettingPage": true
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 340,
+    "height": 460
+  }
+}
