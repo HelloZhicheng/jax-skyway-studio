@@ -76,3 +76,9 @@
 
 /cdn/128/widgets/chunks/jax-shell-public-share-env12.js
   Cache-Control: public, max-age=31536000, immutable
+
+/cdn/128/widgets/jaxtwin-unified-shell-env14/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/cdn/128/widgets/chunks/jax-shell-public-share-env14.js
+  Cache-Control: public, max-age=31536000, immutable
