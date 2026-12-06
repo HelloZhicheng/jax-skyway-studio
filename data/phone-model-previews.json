@@ -1,6 +1,16 @@
 {
   "version": 1,
   "entries": {
+    "ca71a2b7cacf374e08ab0c99de012e4ab1285b1e167c1f810953d893359bfe16": {
+      "path": "/data/model-previews/ca71a2b7cacf374e08ab0c99de012e4ab1285b1e167c1f810953d893359bfe16.phone-arcgis2.glb",
+      "size": 2162392,
+      "revision": "arcgis2"
+    },
+    "d9a78735ab27ca30701b91f8c922c4de14b94385daedc0cac71318a901c44605": {
+      "path": "/data/model-previews/d9a78735ab27ca30701b91f8c922c4de14b94385daedc0cac71318a901c44605.phone-arcgis2.glb",
+      "size": 2533164,
+      "revision": "arcgis2"
+    },
     "34b7334817c04dcdd8b96637d969dde1dff04304e0ec61ca2bb0ca033a6a54e3": {
       "key": "workspaces/16840083-63d2-4288-80b2-099d36638c0f/models/ce2cce10-8721-4ebd-b9f7-5361667aa676/model-1793897941124-du5ypzzt.phone-34b7334817c0-lite2.glb",
       "size": 5845544,
@@ -35,9 +45,9 @@
       "revision": "lite2"
     },
     "150186fd9b563b49816edc479ff665092bdf077de59e51a97e6dd29ffed45a33": {
-      "path": "/data/model-previews/150186fd9b563b49816edc479ff665092bdf077de59e51a97e6dd29ffed45a33.phone-arcgis1.glb",
-      "size": 18206228,
-      "revision": "arcgis1"
+      "path": "/data/model-previews/150186fd9b563b49816edc479ff665092bdf077de59e51a97e6dd29ffed45a33.phone-arcgis2.glb",
+      "size": 2976984,
+      "revision": "arcgis2"
     },
     "8fed7fcdf8500922923b5f3b416c4551da074916dcd6dfd9f20f204d88b9f489": {
       "path": "/data/model-previews/8fed7fcdf8500922923b5f3b416c4551da074916dcd6dfd9f20f204d88b9f489.phone-arcgis1.glb",
