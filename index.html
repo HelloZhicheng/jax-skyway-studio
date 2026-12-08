@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-us"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=yes"/><meta http-equiv="X-UA-Compatible" content="IE=EDGE"/><meta name="google-site-verification" content="Gl928UcZRBt8t7njrpXivrsVrbVcc7sLybtCMZ6Dzlg"/><meta name="jax-release" content="editor-layal-display-20261208"/><title>JAX Skyway Studio</title><link rel="shortcut icon" href="assets/exb.ico"><base href="./cdn/128/"/><style>* {
+<!doctype html><html lang="en-us"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=yes"/><meta http-equiv="X-UA-Compatible" content="IE=EDGE"/><meta name="google-site-verification" content="Gl928UcZRBt8t7njrpXivrsVrbVcc7sLybtCMZ6Dzlg"/><meta name="jax-release" content="editor-phone-memory-20261208"/><title>JAX Skyway Studio</title><link rel="shortcut icon" href="assets/exb.ico"><base href="./cdn/128/"/><style>* {
 				scrollbar-color: var(--light-600) transparent;
 			}
 			html, body{
@@ -117,4 +117,15 @@
 
 		"esri/": "https://API_URL/esri/"
 	}
-}</script><script>(async()=>{const release="editor-layal-display-20261208";try{await fetch(new URL("config.json",document.baseURI),{cache:"reload",headers:{"cache-control":"no-cache","x-jax-release":release}})}catch(error){console.warn("Could not refresh the app configuration before startup.",error)}const script=document.createElement("script");script.src=`./jimu-core/init.js?release=${release}`;document.body.appendChild(script)})()</script></body></html>
+}</script><script>(function phoneReviewBootstrap(){
+ const url=new URL(location.href)
+ const publicRoute=['exhibition','share'].some(key=>url.searchParams.has(key))
+ if(!publicRoute&&url.searchParams.get('config')==='phone-review-map.json'){
+  url.searchParams.delete('config');history.replaceState(history.state,'',url.href);return
+ }
+ const mobile=/iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent||'')||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)||url.searchParams.get('mobile')==='1'
+ if(!mobile||url.searchParams.get('desktop')==='1'||url.searchParams.has('config'))return
+ if(!publicRoute)return
+ url.searchParams.set('config','phone-review-map.json')
+ history.replaceState(history.state,'',url.href)
+})()</script><script>(async()=>{const release="editor-phone-memory-20261208";try{await fetch(new URL("config.json",document.baseURI),{cache:"reload",headers:{"cache-control":"no-cache","x-jax-release":release}})}catch(error){console.warn("Could not refresh the app configuration before startup.",error)}const script=document.createElement("script");script.src=`./jimu-core/init.js?release=${release}`;document.body.appendChild(script)})()</script></body></html>
