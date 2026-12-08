@@ -109,3 +109,6 @@
 
 /cdn/128/widgets/chunks/jaxtwin-glb-import_src_runtime_planning-schema_ts.js
   Cache-Control: no-cache, must-revalidate
+
+/cdn/128/phone-review-map.json
+  Cache-Control: no-cache, must-revalidate
