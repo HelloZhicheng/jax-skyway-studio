@@ -112,3 +112,10 @@
 
 /cdn/128/phone-review-map.json
   Cache-Control: no-cache, must-revalidate
+
+/cdn/128/mobile-map-2d.json
+  Cache-Control: no-cache, must-revalidate
+
+
+/cdn/128/mobile-map-3d.json
+  Cache-Control: no-cache, must-revalidate

@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-us"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=yes"/><meta http-equiv="X-UA-Compatible" content="IE=EDGE"/><meta name="google-site-verification" content="Gl928UcZRBt8t7njrpXivrsVrbVcc7sLybtCMZ6Dzlg"/><meta name="jax-release" content="editor-phone-memory-20261208"/><title>JAX Skyway Studio</title><link rel="shortcut icon" href="assets/exb.ico"><base href="./cdn/128/"/><style>* {
+<!doctype html><html lang="en-us"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=yes"/><meta http-equiv="X-UA-Compatible" content="IE=EDGE"/><meta name="google-site-verification" content="Gl928UcZRBt8t7njrpXivrsVrbVcc7sLybtCMZ6Dzlg"/><meta name="jax-release" content="editor-phone-map-20261208"/><title>JAX Skyway Studio</title><link rel="shortcut icon" href="assets/exb.ico"><base href="./cdn/128/"/><style>* {
 				scrollbar-color: var(--light-600) transparent;
 			}
 			html, body{
@@ -119,13 +119,18 @@
 	}
 }</script><script>(function phoneReviewBootstrap(){
  const url=new URL(location.href)
- const publicRoute=['exhibition','share'].some(key=>url.searchParams.has(key))
- if(!publicRoute&&url.searchParams.get('config')==='phone-review-map.json'){
-  url.searchParams.delete('config');history.replaceState(history.state,'',url.href);return
- }
  const mobile=/iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent||'')||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)||url.searchParams.get('mobile')==='1'
- if(!mobile||url.searchParams.get('desktop')==='1'||url.searchParams.has('config'))return
- if(!publicRoute)return
- url.searchParams.set('config','phone-review-map.json')
+ if(!mobile||url.searchParams.get('desktop')==='1')return
+ const custom=url.searchParams.get('config')
+ if(custom&&!/^(phone-review-map|mobile-map-(2d|3d))\.json$/.test(custom))return
+ const publicRoute=['exhibition','share'].some(key=>url.searchParams.has(key))
+ const sceneRoute=publicRoute||['student','admin','jaxboard','jaxboardscene','jaxboardexperience','jaxexperience','experience','jaxscene'].some(key=>url.searchParams.has(key))
+ const requested=url.searchParams.get('phoneView')
+ const dimension=sceneRoute?'3d':requested==='2d'||requested==='3d'?requested:custom==='mobile-map-3d.json'||/widget_435=active_datasource_id:dataSource_(15|16)(?:&|$)/.test(url.hash)?'3d':'2d'
+ url.searchParams.set('mobile','1');url.searchParams.set('phoneView',dimension)
+ url.searchParams.set('config',publicRoute?'phone-review-map.json':`mobile-map-${dimension}.json`)
+ // The selected config knows its actual source ID. Old links may name a
+ // different WebScene; never reintroduce a second source through the hash.
+ url.hash=url.hash.replace(/^#/,'').split('&').filter(part=>part&&!part.startsWith('widget_435=')).join('&')
  history.replaceState(history.state,'',url.href)
-})()</script><script>(async()=>{const release="editor-phone-memory-20261208";try{await fetch(new URL("config.json",document.baseURI),{cache:"reload",headers:{"cache-control":"no-cache","x-jax-release":release}})}catch(error){console.warn("Could not refresh the app configuration before startup.",error)}const script=document.createElement("script");script.src=`./jimu-core/init.js?release=${release}`;document.body.appendChild(script)})()</script></body></html>
+})()</script><script>(async()=>{const release="editor-phone-map-20261208";try{await fetch(new URL("config.json",document.baseURI),{cache:"reload",headers:{"cache-control":"no-cache","x-jax-release":release}})}catch(error){console.warn("Could not refresh the app configuration before startup.",error)}const script=document.createElement("script");script.src=`./jimu-core/init.js?release=${release}`;document.body.appendChild(script)})()</script></body></html>
